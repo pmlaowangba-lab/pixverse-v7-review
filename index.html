@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PixVerse V7 小绿书全套素材（8张高清贴图 + 正文）</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #F7F6F0;
+    color: #16231F;
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    line-height: 1.65;
+    padding: 28px 20px 60px;
+  }
+  .wrap { max-width: 1280px; margin: 0 auto; }
+  .header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding-bottom: 20px;
+    border-bottom: 1.5px solid rgba(15,76,58,0.16);
+    margin-bottom: 24px;
+  }
+  .title-block h1 { font-size: 24px; font-weight: 800; color: #0F4C3A; }
+  .title-block p { font-size: 13.5px; color: #51635D; margin-top: 4px; }
+  .badge {
+    background: #0F4C3A;
+    color: #fff;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 999px;
+  }
+  .copy-card {
+    background: #fff;
+    border: 1.5px solid #0F4C3A;
+    border-radius: 14px;
+    box-shadow: 0 4px 0 #E88B14;
+    padding: 20px 22px;
+    margin-bottom: 30px;
+  }
+  .copy-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .copy-head h2 { font-size: 16px; color: #0F4C3A; font-weight: 700; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #0F4C3A;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 15px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: opacity 0.15s;
+  }
+  .btn:hover { opacity: 0.9; }
+  .btn.orange { background: #E88B14; color: #fff; }
+  .copy-text {
+    white-space: pre-wrap;
+    font-size: 14px;
+    color: #24332E;
+    background: #F9F8F3;
+    border: 1px solid rgba(15,76,58,0.12);
+    border-radius: 10px;
+    padding: 16px;
+  }
+  .sec-title {
+    font-size: 17px;
+    font-weight: 800;
+    color: #0F4C3A;
+    margin-bottom: 16px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 22px;
+  }
+  .card {
+    background: #fff;
+    border: 1px solid rgba(15,76,58,0.16);
+    border-radius: 14px;
+    padding: 12px;
+    box-shadow: 0 4px 16px rgba(15,76,58,0.06);
+    display: flex;
+    flex-direction: column;
+  }
+  .card img {
+    width: 100%;
+    border-radius: 9px;
+    display: block;
+    cursor: zoom-in;
+    border: 1px solid rgba(0,0,0,0.06);
+  }
+  .card-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 12px;
+  }
+  .label { font-size: 13px; font-weight: 700; color: #1E322C; }
+  .dl {
+    font-size: 12px;
+    font-weight: 700;
+    color: #0F4C3A;
+    background: #E8F3EE;
+    padding: 5px 11px;
+    border-radius: 6px;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .dl:hover { background: #d4ebe1; }
+  .lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(10,14,16,0.9);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    cursor: zoom-out;
+  }
+  .lightbox.show { display: flex; }
+  .lightbox img { max-width: 96vw; max-height: 94vh; border-radius: 10px; box-shadow: 0 12px 40px rgba(0,0,0,0.5); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <div class="title-block">
+      <h1>PixVerse V7 小绿书全套实测素材</h1>
+      <p>8 张 3:4 超清贴图（1620×2160 PNG）＋ 配套发布正文｜点击图片可放大预览，点击按钮可下载原图</p>
+    </div>
+    <span class="badge">老王霸AI产品观 · 复审终版</span>
+  </div>
+
+  <div class="copy-card">
+    <div class="copy-head">
+      <h2>小绿书发布正文（已对齐官方最新口径）</h2>
+      <button class="btn orange" id="copyBtn" onclick="copyArticle()">一键复制正文</button>
+    </div>
+    <div class="copy-text" id="articleText">国产视频模型直接跨进 60 秒时代了。以前用 AI 做 1 分钟视频，得拆成十几段 5 秒短片慢慢抽卡拼接，这次我实测了爱诗科技刚上的 PixVerse V7，他们家在海外一直很火，全球已经有 1.7 亿用户了。我连跑了短剧、原创 MV、多画风和实体电商视频，确实能拿来正式干活了。
+
+1. 60 秒长镜头直出 Beta 模式，我跑了一条 60 年代重生打猎短剧，从雪夜发誓、弹出追踪系统光幕到朝阳扛猎物回村，全程同套人脸棉袄不串戏。
+2. 100 毫秒级时间戳控镜，实测 60 秒国风武侠 MV，14.2 秒推剑格、22.4 秒剑气斩雨全都精准踩点，原生女声和白色中文字幕也清晰没错字。
+3. 复杂脚本与多画风都能吃透，同一个竹林女剑客换黏土定格、赛璐璐日漫和写实电影风，材质和光影层次都按脚本落地。
+4. 实体商品稳还原，墨绿保温杯上手拧开银盖露出金属螺纹，三行英文和 500ml 小字全程不变形，还能出无字幕干净底片直接投流。
+5. 多模态工作台集成图文、多参、首尾帧、编辑、续写和动作模仿，做爆款换品或出海很顺手。日常高频测创意建议先开 480P 快速试脚本，测试数据显示 480P 图生 15 秒及 30 秒耗时中位数分别约 70 秒和 100 秒，同条件下约为对标旗舰模型的五分之一，定稿再切高清出片。
+
+完整 60 秒短剧和武侠 MV 提示词放评论区了，做短剧、电商投流的朋友建议先收藏。
+
+#PixVerseV7 #爱诗科技 #AI视频生成 #AI工具测评</div>
+  </div>
+
+  <div class="sec-title">全套 8 张高清贴图（点击大图预览 / 支持单张原图下载）</div>
+  <div class="grid">
+    <div class="card">
+      <img src="./00_cover.png" alt="01 封面页" onclick="openLb(this.src)">
+      <div class="card-foot"><span class="label">01 / 封面页</span><a class="dl" href="./00_cover.png" download="00_封面.png">下载原图</a></div>
+    </div>
+    <div class="card">
+      <img src="./01_pain.png" alt="02 痛点拆解页" onclick="openLb(this.src)">
+      <div class="card-foot"><span class="label">02 / 痛点拆解页</span><a class="dl" href="./01_pain.png" download="01_正文_痛点拆解.png">下载原图</a></div>
+    </div>
+    <div class="card">
+      <img src="./02_drama60s.png" alt="03 60秒短剧实测" onclick="openLb(this.src)">
+      <div class="card-foot"><span class="label">03 / 60秒长镜头Beta短剧</span><a class="dl" href="./02_drama60s.png" download="02_正文_60秒短剧.png">下载原图</a></div>
+    </div>
+    <div class="card">
+      <img src="./03_mv_timestamp.png" alt="04 100ms卡拍MV" onclick="openLb(this.src)">
+      <div class="card-foot"><span class="label">04 / 100ms时间戳MV卡拍</span><a class="dl" href="./03_mv_timestamp.png" download="03_正文_100ms卡拍MV.png">下载原图</a></div>
+    </div>
+    <div class="card">
+      <img src="./04_multistyle.png" alt="05 四风格指令遵循" onclick="openLb(this.src)">
+      <div class="card-foot"><span class="label">05 / 复杂脚本与4种画风</span><a class="dl" href="./04_multistyle.png" download="04_正文_多风格遵循.png">下载原图</a></div>
+    </div>
+    <div class="card">
+      <img src="./05_product.png" alt="06 商品级精准还原" onclick="openLb(this.src)">
+      <div class="card-foot"><span class="label">06 / 水杯商品级精准还原</span><a class="dl" href="./05_product.png" download="05_正文_商品级还原.png">下载原图</a></div>
+    </div>
+    <div class="card">
+      <img src="./06_multimodal.png" alt="07 多模态工作台" onclick="openLb(this.src)">
+      <div class="card-foot"><span class="label">07 / 多模态与480P档位参考</span><a class="dl" href="./06_multimodal.png" download="06_正文_多模态工作台.png">下载原图</a></div>
+    </div>
+    <div class="card">
+      <img src="./07_outro.png" alt="08 实测总结页" onclick="openLb(this.src)">
+      <div class="card-foot"><span class="label">08 / 实测总结页</span><a class="dl" href="./07_outro.png" download="07_正文_实测总结.png">下载原图</a></div>
+    </div>
+  </div>
+</div>
+
+<div class="lightbox" id="lb" onclick="this.classList.remove('show')">
+  <img id="lbImg" src="" alt="放大预览">
+</div>
+
+<script>
+function openLb(src) {
+  document.getElementById('lbImg').src = src;
+  document.getElementById('lb').classList.add('show');
+}
+function copyArticle() {
+  const txt = document.getElementById('articleText').innerText;
+  navigator.clipboard.writeText(txt).then(() => {
+    const btn = document.getElementById('copyBtn');
+    btn.innerText = '已复制 ✓';
+    setTimeout(() => btn.innerText = '一键复制正文', 1800);
+  });
+}
+</script>
+</body>
+</html>
